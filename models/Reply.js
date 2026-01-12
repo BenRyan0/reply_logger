@@ -20,6 +20,13 @@ const ReplySchema = new mongoose.Schema(
 
     email_id: String,
     display_name: String,
+
+    // ✅ NEW FIELD
+    isProcessed: {
+      type: Boolean,
+      default: false,
+      index: true,
+    },
   },
   { timestamps: true }
 );
